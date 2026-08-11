@@ -155,14 +155,12 @@ document.addEventListener("DOMContentLoaded", async () => {
         const container = document.querySelector(".gallery");
 
         misc.forEach(file => {
-
             if (file.endsWith(".webp")) {
                 const img = document.createElement("img");
                 img.src = `/Portfolio-Content/misc/1/${file}`;
                 img.classList.add('gallery-img');
                 img.loading = "lazy";
                 container.appendChild(img);
-                console.log('test');
             } else if (file.endsWith(".mp4")) {
                 const vid = document.createElement("video");
                 vid.src = `/Portfolio-Content/misc/1/${file}`;

@@ -144,11 +144,12 @@ li{
     object-fit: cover;
     vertical-align: middle;
 }
+.client-list{
+    height: 130px;
+    flex-wrap: wrap;
+}
 
 /* **********MISC*********** */
-.misc-menu{
-    padding: 0;
-}
 .gallery-img{
     /* height: fit-content; */
     margin-bottom: 1rem;
@@ -167,5 +168,11 @@ footer{
 @media (min-width: 768px) {
     .project-info {
         padding-left: 0.8rem;
+    }
+}
+@media (max-width: 576px) {
+    .client-list{
+        height: auto;
+        flex-wrap: nowrap;
     }
 }
