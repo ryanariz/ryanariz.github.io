@@ -140,9 +140,13 @@ li{
     aspect-ratio: 1/1;
     width: 100%;
     margin-bottom: 0.8rem;
+    padding-right: 0; 
     filter: grayscale();
     object-fit: cover;
     vertical-align: middle;
+}
+.col-media{
+    padding-right: 0 !important;
 }
 .client-list{
     height: 130px;
