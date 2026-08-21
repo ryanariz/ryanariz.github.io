@@ -37,16 +37,40 @@
                 ],
                 [
                     {
-                        "type": "text-img",
+                        "type": "copy",
+                        "text": "EVENT COVERAGE"
+                    }
+                ],
+                [
+                    {
+                        "type": "img-link-row",
                         "class": "original",
-                        "text": "RENDER DRAFT",
-                        "src": "/Portfolio-Content/primero-latino/sketch-render.webp"
+                        "src": "/Portfolio-Content/primero-latino/vid1.webp",
+                        "link": "https://www.instagram.com/p/DPvvPxoEdwx/"
                     },
                     {
-                        "type": "text-img",
+                        "type": "img-link-row",
                         "class": "original",
-                        "text": "SKETCH DRAFT",
-                        "src": "/Portfolio-Content/primero-latino/sketch-original.webp"
+                        "src": "/Portfolio-Content/primero-latino/vid2.webp",
+                        "link": "https://www.instagram.com/p/DO866a7DgKn/"
+                    },
+                    {
+                        "type": "img-link-row",
+                        "class": "original",
+                        "src": "/Portfolio-Content/primero-latino/vid3.webp",
+                        "link": "https://www.instagram.com/p/DO8JYxjjvNA/"
+                    }
+                ],
+                [
+                    {
+                        "type": "copy",
+                        "text": "CREDITS"
+                    }
+                ],
+                [
+                    {
+                        "type": "copy-body",
+                        "text": "Event Producer: Sovereign Bee Events<br>Videographer: Bertrand Jean<br>Fabrication: Good Company, Printed Graphics"
                     }
                 ]
             ]

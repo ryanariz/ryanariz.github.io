@@ -109,6 +109,15 @@ document.addEventListener("DOMContentLoaded", async () => {
                         <div class="col col-12 col-lg-6"></div>
                     `
                 }
+                //COPY TEXT WHITE
+                if (item.type === "copy-body"){
+                    return `
+                        <div class="col col-12 col-lg-6">
+                            <div class="col"><p class="txt-white">${item.text}</p></div>
+                        </div>
+                        <div class="col col-12 col-lg-6"></div>
+                    `
+                }
                 // TEXT + IMG (TEXT LIGHT)
                 if (item.type === "text-img") {
                     return `
@@ -116,6 +125,16 @@ document.addEventListener("DOMContentLoaded", async () => {
                             <div class="col"><p class="txt-light">${item.text}</p></div>
                             <div class="col"><img src="${item.src}" class="${item.class} page-media" loading="lazy"></div>
                         </div>
+                    `
+                }
+                // IMAGE LINK ROW - CAN APPLY TO IMAGES TOO IF NEEDED
+                if (item.type === "img-link-row") {
+                    return `
+                    <div class="col col-${colSize}">
+                        <a href="${item.link}">
+                            <img src="${item.src}" class="${item.class} page-media" loading="lazy">
+                        </a>    
+                    </div>
                     `
                 }
         
