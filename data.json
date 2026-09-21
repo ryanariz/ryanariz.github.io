@@ -370,6 +370,23 @@
             ]
         },
         {
+            "id":"neighbor-fest",
+            "title":"Neighbor Fest — Coming Soon",
+            "services":["Event Collateral Design", "Production Materials"],
+            "date":"2026",
+            "text": "Event map, vendor packet, day-of playbook, and environmental signage design for Neighbor Fest's once-a-year showdown at Queens Botanical Garden.",
+            "main":"/Portfolio-Content/instagram/main.webp",
+            "media": [
+                [
+                    {
+                        "type": "image",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/neighborfest.webp"
+                    }
+                ]
+            ]
+        },
+        {
             "id":"dignitary",
             "title":"Dignitary — Under the Throggs Neck",
             "services":["Album Design", "Merch Design"],
@@ -1014,16 +1031,15 @@
     ],
     "misc":
     [
-        "spanx-cafe.webp",
+        
         "streets.webp",
         "collage-vintage.mp4",
-        "pistons.webp",
         "lewis-black.webp",
+        "matiz.webp",
         "moxie.webp",
         "haunted-bank.webp",
         "celsius.webp",
-        "agog-back.webp",
-        "wnba.webp",
+        "hdsid.webp",
         "growing-pains.mp4",
         "inter-pass.webp",
         "blue-strawberry.webp",
@@ -1034,9 +1050,7 @@
         "soleanna-s.webp",
         "zakk.webp",
         "dragonette.webp",
-        "spanx-bar.webp",
         "dome.mp4",
-        "flaujee.webp",
         "inter-shirt.webp"
     ]   
 }
