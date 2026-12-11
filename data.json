@@ -6,9 +6,15 @@
             "title":"Primero Latino — La Salita de Washington Heights",
             "services":["Spatial Previsualization","Experiential Design","3D Rendering"],
             "date":"2025",
-            "text": "For the 25th NYLFF Closing Block Party, and in collaboration with event planner Sovereign Bee, I developed the previsualization renders for Primero Latino's La Salita de Washington Heights. The nostalgic installation was inspired by Bad Bunny's La Casita Pop Up and designed to celebrate the culture and presence of the Latino community.</p><p>In addition to creating the renderings, I assisted with on-site installation and event setup, helping translate the visual concept into the final physical experience for the festival’s closing celebration.</p><p>Click <a href=\"https://www.instagram.com/p/DPvvPxoEdwx/\" class=\"lnk-copy\">here</a> to see a glimpse of the event.",
+            "text": "For the 25th NYLFF Closing Block Party, and in collaboration with event planner Sovereign Bee, I developed the previsualization renders for Primero Latino's La Salita de Washington Heights. The nostalgic installation was inspired by Bad Bunny's La Casita Pop Up and designed to celebrate the culture and presence of the Latino community.<br><br>In addition to creating the renderings, I assisted with on-site installation and event setup, helping translate the visual concept into the final physical experience for the festival’s closing celebration.<br><br>Click <a href=\"https://www.instagram.com/p/DPvvPxoEdwx/\" class=\"lnk-copy\">here</a> to see a glimpse of the event.",
             "main":"/Portfolio-Content/primero-latino/main.webp",
             "media": [
+                [
+                    {
+                        "type": "copy",
+                        "text": "RENDERS"
+                    }
+                ],
                 [
                     {
                         "type": "image",
@@ -37,8 +43,15 @@
                 ],
                 [
                     {
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
                         "type": "copy",
-                        "text": "EVENT COVERAGE"
+                        "text": "EVENT COVERAGE",
+                        "style": "mt-5"
                     }
                 ],
                 [
@@ -63,8 +76,15 @@
                 ],
                 [
                     {
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
                         "type": "copy",
-                        "text": "CREDITS"
+                        "text": "CREDITS",
+                        "style": "mt-5"
                     }
                 ],
                 [
@@ -76,7 +96,7 @@
             ]
         },
         {
-            "id":"instagram",
+            "id":"instagram-cfg",
             "title":"Instagram x Camp Flog Gnaw Festival",
             "services":["Illustration","Merchandise Design"],
             "date":"2025",
@@ -85,36 +105,39 @@
             "media": [
                 [
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "square",
-                        "src": "/Portfolio-Content/instagram/patch-shoe.webp"
+                        "src": "/Portfolio-Content/instagram/patch-shoe-2.webp",
+                        "style": "mt-5"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "square",
-                        "src": "/Portfolio-Content/instagram/patch-tent.webp"
-                    },
-                    {
-                        "type": "image",
-                        "class": "square",
-                        "src": "/Portfolio-Content/instagram/patch-dome.webp"
+                        "src": "/Portfolio-Content/instagram/patch-tent-2.webp"
                     }
                 ],
                 [
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "square",
-                        "src": "/Portfolio-Content/instagram/patch-purple.webp"
+                        "src": "/Portfolio-Content/instagram/patch-dome-2.webp"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "square",
-                        "src": "/Portfolio-Content/instagram/patch-wheel.webp"
+                        "src": "/Portfolio-Content/instagram/patch-purple-2.webp"
+                    }
+                ],
+                [
+                    {
+                        "type": "image-col",
+                        "class": "square",
+                        "src": "/Portfolio-Content/instagram/patch-wheel-2.webp"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "square",
-                        "src": "/Portfolio-Content/instagram/patch-pink.webp"
+                        "src": "/Portfolio-Content/instagram/patch-pink-2.webp"
                     }
                 ]
             ]
@@ -168,9 +191,15 @@
             "title":"Good Company",
             "services":["Brand Identity Design","Interior Design"],
             "date":"2025",
-            "text": "Good Company has spent over a decade bringing ideas to fruition through fabrication. Their work spans scenic structures for weddings at the Plaza Hotel, set build-outs for brand activations in House of Blues, and most recently, a custom metal helix installation for the St. Louis Art Museum.</p><p>When they approached me, they were operating under an outdated visual identity and an unfinished studio space. While they had built a reputation for expert draping and seamless installs, Fabian, the owner, wanted the brand to better reflect the creativity and innovation behind their work.</p><p>The result was a brand and studio refresh that positioned Good Company for the artists, institutions and concept-driven clients it hopes to attract in the future.",
+            "text": "Good Company has spent over a decade bringing ideas to fruition through fabrication. Their work spans scenic structures for weddings at the Plaza Hotel, set build-outs for brand activations in House of Blues, and most recently, a custom metal helix installation for the St. Louis Art Museum.<br><br>When they approached me, they were operating under an outdated visual identity and an unfinished studio space. While they had built a reputation for expert draping and seamless installs, Fabian, the owner, wanted the brand to better reflect the creativity and innovation behind their work.<br><br>The result was a brand and studio refresh that positioned Good Company for the artists, institutions and concept-driven clients it hopes to attract in the future.",
             "main":"/Portfolio-Content/instagram/main.webp",
             "media": [
+                [
+                    {
+                        "type": "copy",
+                        "text": "INTERIOR RENDERS"
+                    }
+                ],
                 [
                     {
                         "type": "image",
@@ -180,31 +209,59 @@
                 ],
                 [
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "original",
                         "src": "/Portfolio-Content/good-company/render2.webp"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "original",
                         "src": "/Portfolio-Content/good-company/render3.webp"
                     }
                 ],
                 [
                     {
-                        "type": "image",
-                        "class": "wide",
-                        "src": "/Portfolio-Content/good-company/tshirt-1.webp"
-                    },
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
                     {
-                        "type": "image",
-                        "class": "wide",
-                        "src": "/Portfolio-Content/good-company/tshirt-2.webp"
-                    },
+                        "type": "copy",
+                        "text": "MERCH DESIGN",
+                        "style": "mt-5"
+                    }
+                ],
+                [
                     {
                         "type": "image",
                         "class": "wide",
                         "src": "/Portfolio-Content/good-company/tshirt-3.webp"
+                    }
+                ],
+                [
+                    {
+                        "type": "image-col",
+                        "class": "wide",
+                        "src": "/Portfolio-Content/good-company/tshirt-2.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "wide",
+                        "src": "/Portfolio-Content/good-company/tshirt-1.webp"
+                    }
+                ],
+                [
+                    {
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
+                        "type": "copy",
+                        "text": "BRAND VISUALS",
+                        "style": "mt-5"
                     }
                 ],
                 [
@@ -216,12 +273,12 @@
                 ],
                 [
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "original",
                         "src": "/Portfolio-Content/good-company/pen.webp"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "original",
                         "src": "/Portfolio-Content/good-company/card.webp"
                     },
@@ -233,7 +290,13 @@
                 ],
                 [
                     {
-                        "type": "text-img",
+                        "type":"hr-line",
+                        "style": "mt-5 mb-5"
+                    }
+                ],
+                [
+                    {
+                        "type": "text-img-vt",
                         "class": "original",
                         "text": "Prior Logo",
                         "src": "/Portfolio-Content/good-company/old-logo.webp"
@@ -241,7 +304,7 @@
                 ],
                 [
                     {
-                        "type": "text-img",
+                        "type": "text-img-vt",
                         "class": "original",
                         "text": "New Logo",
                         "src": "/Portfolio-Content/good-company/new-logo.webp"
@@ -254,36 +317,45 @@
             "title":"MIGSSOLIS",
             "services":["Merch Design", "Flyer Design", "Album Cover Design"],
             "date":"2025",
-            "text": "Creator of Soleanna Run Club and ShopSoleanna, Migssolis has established a community around movement and wellness. The run club consistently collaborates with local businesses and groups such as Running Latte Club and A7SC, as well as brands like Nike Running and Adidas Running.</p><p>I've worked with Migssolis on assets for his shop's physical products, the club's digital flyers, and, previously, his celebratory tenth DJ mix.",
+            "text": "Creator of Soleanna Run Club and ShopSoleanna, Migssolis has established a community around movement and wellness. The run club consistently collaborates with local businesses and groups such as Running Latte Club and A7SC, as well as brands like Nike Running and Adidas Running.<br><br>I've worked with Migssolis on assets for his shop's physical products, the club's digital flyers, and, previously, his celebratory tenth DJ mix.",
             "main":"/Portfolio-Content/instagram/main.webp",
             "media": [
                 [
                     {
-                        "type": "copy",
-                        "text": "Cherri Baby Tee - Y2K inspired T-Shirt design for ShopSoleanna's first drop"
+                        "type": "copy-body",
+                        "text": "Cherri Baby Tee",
+                        "body": "Y2K inspired T-Shirt design for ShopSoleanna's first drop"
                     }
                 ],
                 [
-                    {
-                        "type": "image",
-                        "class": "square",
-                        "src": "/Portfolio-Content/migssolis/cherri1.webp"
-                    },
                     {
                         "type": "image",
                         "class": "square",
                         "src": "/Portfolio-Content/migssolis/cherri3.webp"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
+                        "class": "square",
+                        "src": "/Portfolio-Content/migssolis/cherri1.webp"
+                    },
+                    {
+                        "type": "image-col",
                         "class": "square",
                         "src": "/Portfolio-Content/migssolis/cherri2.webp"
                     }
                 ],
                 [
                     {
-                        "type": "copy",
-                        "text": "Track Star Crewneck Sweatshirt - Assisted with alignment and print-ready production"
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
+                        "type": "copy-body",
+                        "text": "Track Star Crewneck Sweatshirt",
+                        "body": "Assisted with alignment and print-ready production",
+                        "style": "mt-5"
                     }
                 ],
                 [
@@ -293,43 +365,28 @@
                         "src": "/Portfolio-Content/migssolis/crew1.webp"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "square",
                         "src": "/Portfolio-Content/migssolis/crew2.webp"
                     },
                     {
-                        "type": "image",
+                        "type": "image-col",
                         "class": "square",
                         "src": "/Portfolio-Content/migssolis/crew3.webp"
                     }
                 ],
                 [
                     {
-                        "type": "copy",
-                        "text": "SOLEANNA RUN CLUB - FLYER DESIGNS"
+                        "type":"hr-line",
+                        "style": "mt-5"
                     }
                 ],
                 [
                     {
-                        "type": "image",
-                        "class": "square",
-                        "src": "/Portfolio-Content/migssolis/flyer1.webp"
-                    },
-                    {
-                        "type": "image",
-                        "class": "square",
-                        "src": "/Portfolio-Content/migssolis/flyer2.webp"
-                    },
-                    {
-                        "type": "image",
-                        "class": "square",
-                        "src": "/Portfolio-Content/migssolis/flyer4.webp"
-                    }
-                ],
-                [
-                    {
-                        "type":"copy",
-                        "text":"SOUNDS FROM SOLEANNA - album cover & t-shirt<br>inspired by retro comic villains and lucha mask iconography"
+                        "type":"copy-body",
+                        "text":"SOUNDS BY SOLEANNA",
+                        "body": "Album cover & t-shirt inspired by retro comic villains and lucha mask iconography",
+                        "style":"mt-5"
                     }
                 ],
                 [
@@ -351,7 +408,7 @@
             "title":"Trip-Hop Beer Series — Coming Soon",
             "services":["Package Design"],
             "date":"2025",
-            "text": "A conceptual packaging project reimagining trip-hop albums as craft beer brands.</p><p>Inspired by Jesse Nyberg's <a href=\"https://jessenyberg.design/hardcore-alphabet\" class=\"txt-white\"><i>Hardcore Alphabet Album Art Series.</i></a></p>",
+            "text": "A conceptual packaging project reimagining trip-hop albums as craft beer brands.<br><br>Inspired by Jesse Nyberg's <a href=\"https://jessenyberg.design/hardcore-alphabet\" class=\"lnk-white\"><i>Hardcore Alphabet Album Art Series.</i></a></p>",
             "main":"/Portfolio-Content/instagram/main.webp",
             "media": [
                 [
@@ -371,29 +428,116 @@
         },
         {
             "id":"neighbor-fest",
-            "title":"Neighbor Fest — Coming Soon",
+            "title":"Neighbor Fest",
             "services":["Event Collateral Design", "Production Materials"],
             "date":"2026",
-            "text": "Event map, vendor packet, day-of playbook, and environmental signage design for Neighbor Fest's once-a-year showdown at Queens Botanical Garden.",
+            "text": "Environmental signage and event badge design for Neighbor Fest 2026 at Queens Botanical Garden.",
             "main":"/Portfolio-Content/instagram/main.webp",
             "media": [
                 [
                     {
-                        "type": "image",
+                        "type": "copy",
+                        "text": "ENVIRONMENTAL SIGNAGE"
+                    }
+                ],
+                [
+                    {
+                        "type": "image-col",
                         "class": "original",
-                        "src": "/Portfolio-Content/neighbor-fest/neighborfest.webp"
+                        "src": "/Portfolio-Content/neighbor-fest/adobe-lawn-sign.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/bar-sign.webp"
+                    }
+                ],
+                [
+                    {
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
+                        "type": "copy",
+                        "text": "EVENT BADGES",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/working-1.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/sponsor-1.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/staff-1.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/press-1.webp"
+                    }
+                ],
+                [
+                    {
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
+                        "type": "copy",
+                        "text": "ALTERNATIVE BRAND-FORWARD EVENT BADGES",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/working-2.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/sponsor-2.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/staff-2.webp"
+                    },
+                    {
+                        "type": "image-col",
+                        "class": "original",
+                        "src": "/Portfolio-Content/neighbor-fest/press-2.webp"
                     }
                 ]
             ]
         },
         {
             "id":"dignitary",
-            "title":"Dignitary — Under the Throggs Neck",
+            "title":"Dignitary — Underneath the Throggs Neck",
             "services":["Album Design", "Merch Design"],
             "date":"2025",
-            "text": "Gnarly-yet-clean album cover design for agressive-punk band Dignitary's 2024 album <i>Underneath the Throggs Neck</i>. ",
+            "text": "Gnarly album cover design for agressive-punk band Dignitary's 2024 album <i>Underneath the Throggs Neck</i>. ",
             "main":"/Portfolio-Content/instagram/main.webp",
             "media": [
+                [
+                    {
+                        "type": "copy",
+                        "text": "FINAL ALBUM DESIGN"
+                    }
+                ],
                 [
                     {
                         "type": "image",
@@ -408,8 +552,15 @@
                 ],
                 [
                     {
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
                         "type": "copy",
-                        "text": "ALBUM MOODBOARD"
+                        "text": "ALBUM MOODBOARD",
+                        "style": "mt-5"
                     }
                 ],
                 [
@@ -436,8 +587,15 @@
                 ],
                 [
                     {
+                        "type":"hr-line",
+                        "style": "mt-5"
+                    }
+                ],
+                [
+                    {
                         "type": "copy",
-                        "text": "ALBUM DRAFTS"
+                        "text": "ALBUM DRAFTS",
+                        "style": "mt-5"
                     }
                 ],
                 [
@@ -1031,26 +1189,85 @@
     ],
     "misc":
     [
-        
-        "streets.webp",
-        "collage-vintage.mp4",
-        "lewis-black.webp",
-        "matiz.webp",
-        "moxie.webp",
-        "haunted-bank.webp",
-        "celsius.webp",
-        "hdsid.webp",
-        "growing-pains.mp4",
-        "inter-pass.webp",
-        "blue-strawberry.webp",
-        "fresher-air.webp",
-        "movenight.webp",
-        "blunt-love.webp",
-        "sonic-youth.mp4",
-        "soleanna-s.webp",
-        "zakk.webp",
-        "dragonette.webp",
-        "dome.mp4",
-        "inter-shirt.webp"
-    ]   
+        {
+            "file": "spanx-bar.webp",
+            "description": "Spanx x La Ligne",
+            "sub": "through Obsidian Works"
+        },
+        {
+            "file": "wnba.webp",
+            "description": "WNBA All-Star",
+            "sub": "through Obsidian Works"
+        },
+        {
+            "file": "hdsid.webp",
+            "description": "All About Downtown",
+            "sub": "HDSID Street fair merch"
+        },
+        {
+            "file": "grindin.webp",
+            "description": "GRINDIN",
+            "sub": "through Maria moyano productions"
+        },
+        {
+            "file": "streets.webp",
+            "description": "Take It To The Streets",
+            "sub": "North bergen fashion show"
+        },
+        {
+            "file": "collage-vintage.mp4",
+            "description": "Blunt Love",
+            "sub": "stop motion concept"
+        },
+        {
+            "file": "matiz.webp",
+            "description": "Matiz",
+            "sub": "concept brief"
+        },
+        {
+            "file": "moxie.webp",
+            "description": "Moxie Brewery",
+            "sub": "beer concept render"
+        },
+        {
+            "file": "haunted-bank.webp",
+            "description": "NYC HAUNTED BANK",
+            "sub": "INTER NYC seasonal rebrand"
+        },
+        {
+            "file": "pistons.webp",
+            "description": "NBA All-Star Weekend",
+            "sub": "through Obsidian Works"
+        },
+        {
+            "file": "growingpains-cut.mp4",
+            "description": "Growing Pains",
+            "sub": "short animation"
+        },
+        {
+            "file": "spanx-cafe.webp",
+            "description": "Spanx x Pantone",
+            "sub": "through Obsidian Works"
+        },
+        {
+            "file": "inter-pass.webp",
+            "description": "INTER NYC",
+            "sub": "entry ticket"
+        },
+        {
+            "file": "dragonette.webp",
+            "description": "Dragonette Tour Life Spotify Playlist Cover",
+            "sub": "through the syndicate"
+        },
+        {
+            "file": "dome.mp4",
+            "description": "INTER NYC",
+            "sub": "Dome animation"
+        },
+        {
+            "file": "inter-shirt.webp",
+            "description": "INTER NYC",
+            "sub": "merch design"
+        }
+    ]
 }

@@ -66,7 +66,8 @@ document.addEventListener("DOMContentLoaded", async () => {
         // Makes <li> list of services
         const services = project.services.map(service => `<p class="txt-white mb-0">${service}</p>`).join('');
 
-        const media = project.media.map(row => {
+        //Makes media
+        let media = project.media.map(row => {
 
             const colSize = 12 / row.length;
         
@@ -75,12 +76,13 @@ document.addEventListener("DOMContentLoaded", async () => {
                 // IMAGE
                 if (item.type === "image") {
                     return `
-                        <div class="col col-12 col-md-${colSize}">
+                        <div class="col col-12 col-md-${colSize} ${item.style}">
                             <img src="${item.src}" class="${item.class} page-media" loading="lazy">
                         </div>
                     `;
                 }
-                // IMAGE 2 COL - MUST BE EVEN NUMBER OF ITEMS
+                
+                // IMAGES STAY IN ROW OF 2 AT SMALLEST SCREEN - MUST BE EVEN NUMBER OF ITEMS
                 if (item.type === "image-col") {
                     return `
                         <div class="col col-6 col-md-${colSize}">
@@ -103,27 +105,56 @@ document.addEventListener("DOMContentLoaded", async () => {
                 //COPY TEXT LIGHT TITLE WHITE TEXT
                 if (item.type === "copy"){
                     return `
-                        <div class="col col-12 col-lg-6">
-                            <div class="col"><p class="txt-light">${item.text}</p></div>
+                        <div class="col col-12 ${item.style}">
+                            <p class="txt-white-sm">${item.text}</p>
                         </div>
-                        <div class="col col-12 col-lg-6"></div>
                     `
                 }
-                //COPY TEXT WHITE
+                //COPY TEXT W LIGHT BODY
                 if (item.type === "copy-body"){
                     return `
-                        <div class="col col-12 col-lg-6">
-                            <div class="col"><p class="txt-white">${item.text}</p></div>
+                        <div class="col col-12 col-lg-6 ${item.style}">
+                            <p class="txt-white-sm" style="margin-bottom:0;">${item.text}</p>
+                            <p class="txt-white">${item.body}</p>
                         </div>
                         <div class="col col-12 col-lg-6"></div>
                     `
                 }
-                // TEXT + IMG (TEXT LIGHT)
-                if (item.type === "text-img") {
+                // TEXT + IMG (TEXT LIGHT) VERTICAL SUBTITLE HALF ROW
+                if (item.type === "text-img-vt") {
                     return `
                         <div class="col col-12 col-lg-6">
-                            <div class="col"><p class="txt-light">${item.text}</p></div>
-                            <div class="col"><img src="${item.src}" class="${item.class} page-media" loading="lazy"></div>
+                            <p class="txt-white-sm">${item.text}</p>
+                            <img src="${item.src}" class="${item.class} page-media" loading="lazy">
+                        </div>
+                    `
+                }
+                // TEXT + IMG (TEXT LIGHT) HORIZONTAL CAPTION HALF ROW
+                if (item.type === "text-img-hz") {
+                    return `
+                        <div class="col col-12 col-lg-6">
+                            <div class="col col-12">
+                                <p class="txt-white-sm">${item.text}</p>
+                            </div>
+                            <div class="col col-12">
+                                <img src="${item.src}" class="${item.class} page-media" loading="lazy">
+                            </div>
+                        </div>
+                    `
+                }
+                // TEXT + IMG(S) (TEXT LIGHT) HORIZONTAL CAPTION HALF ROW
+                if (item.type === "text-imgs-hz") {
+                    return `
+                        <div class="row d-flex flex-row col col-12 col-lg-6">
+                            <div class="col col-12">
+                                <p class="txt-white-sm">${item.text}</p>
+                            </div>
+                            <div class="col col-6">
+                                <img src="${item.src[0]}" class="${item.class} page-media" loading="lazy">
+                            </div>
+                            <div class="col col-6">
+                                <img src="${item.src[1]}" class="${item.class} page-media" loading="lazy">
+                            </div>
                         </div>
                     `
                 }
@@ -137,6 +168,14 @@ document.addEventListener("DOMContentLoaded", async () => {
                     </div>
                     `
                 }
+                //LINE
+                if (item.type === "hr-line"){
+                    return `
+                    <div class="col col-12 ${item.style}">
+                        <hr class="txt-white line">
+                    </div>
+                    `
+                }
         
             }).join('');
         
@@ -147,16 +186,17 @@ document.addEventListener("DOMContentLoaded", async () => {
             mainReplace.classList.add("row");
             replaceTitle.innerHTML = `${project.title}`;
             infoReplace.innerHTML = `
-                <div class="col col-12 col-lg-6">
-                    <p class="txt-light">About</p>
+                <div class="col col-12 col-lg-6 mt-5">
+                    <p class="txt-white-sm">About</p>
                     <p class="txt-white">${project.text}</p>
                 </div>
                 <div class="col col-3"></div>
-                <div class="col col-12 col-lg-3">
-                    <p class="txt-light">Services</p>
+                <div class="col col-12 col-lg-3 mt-5">
+                    <p class="txt-white-sm">Services</p>
                     <p class="txt-white mb-0">${services}</p>
                 </div>
             `;
+            media += `<div class="col col-12 mt-5"><hr class="txt-white line"></div>`;
             mainReplace.innerHTML = `
                 ${media}
             `;
@@ -173,23 +213,59 @@ document.addEventListener("DOMContentLoaded", async () => {
     function handleClickMisc(){
         const container = document.querySelector(".gallery");
 
-        misc.forEach(file => {
-            if (file.endsWith(".webp")) {
-                const img = document.createElement("img");
-                img.src = `/Portfolio-Content/misc/1/${file}`;
-                img.classList.add('gallery-img');
-                img.loading = "lazy";
-                container.appendChild(img);
-            } else if (file.endsWith(".mp4")) {
-                const vid = document.createElement("video");
-                vid.src = `/Portfolio-Content/misc/1/${file}`;
-                vid.classList.add('gallery-img');
-                vid.autoplay = true;
-                vid.muted = true;
-                vid.loop = true;
-                vid.playsInline = true;
-                container.appendChild(vid);
+        misc.forEach((item, i) => {
+            // Create wrapper
+            const wrapper = document.createElement("div");
+            wrapper.classList.add("col", "col-12", "col-lg-3", "gallery-item");
+
+            let media;
+
+            if (item.file.endsWith(".webp")) {
+                media = document.createElement("img");
+                media.src = `/Portfolio-Content/misc/1/${item.file}`;
+                media.loading = "lazy";
+            } else if (item.file.endsWith(".mp4")) {
+                media = document.createElement("video");
+                media.src = `/Portfolio-Content/misc/1/${item.file}`;
+                media.autoplay = true;
+                media.muted = true;
+                media.loop = true;
+                media.playsInline = true;
             }
+
+            if (!media) return;
+
+            media.classList.add("gallery-img");
+
+            // Descriptor
+            const description = document.createElement("h5");
+            description.classList.add("txt-white-misc", "mb-0");
+            description.textContent = item.description;
+
+            // Descriptor 2
+            const sub = document.createElement("p");
+            sub.classList.add("txt-light-sm");
+            sub.textContent = item.sub;
+
+            // Divider
+            const divider = document.createElement("hr");
+            divider.classList.add("txt-white", "line");
+
+            wrapper.appendChild(media);
+            wrapper.appendChild(description);
+            wrapper.appendChild(sub);
+            wrapper.appendChild(divider);
+
+            container.appendChild(wrapper);
+            
+            // Add full-width divider after every 4 items
+            if ((i + 1) % 4 === 0) {
+                const divider = document.createElement("div");
+                divider.classList.add("col", "col-12");
+                divider.innerHTML = `<hr class="txt-white line gallery-divider">`;
+                container.appendChild(divider);
+            }
+            
         });
     }
     

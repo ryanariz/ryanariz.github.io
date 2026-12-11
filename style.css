@@ -12,11 +12,13 @@ body{
     height: 100svh;
     display: flex;
     flex-direction: column;
-    background: rgb(18, 18, 18);
+    /* background-color: #1a2b4a !important; */
+    background-color: #244b93 !important;
     overflow-x: hidden;
     -ms-overflow-style: none;  /* Internet Explorer 10+ */
     scrollbar-width: none;
 }
+
 body::-webkit-scrollbar{
     display: none;
 }
@@ -43,7 +45,7 @@ a:hover{
 }
 #index-menu{
     z-index: 100;
-    font-size: 0.8rem;
+    font-size: 2rem;
     font-weight: 300;
     display: flex;
     flex-direction: row;
@@ -52,14 +54,30 @@ a:hover{
     padding-top: 0.8rem;
     top: 0;
 }
+#main-body{
+    max-width: 900px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+#about-body{
+    max-width: 900px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
 p, li{
     font-weight: 300;
     color: white;
 }
-.lnk-white{
-    color: white;
+/* #rs{
     text-transform: uppercase;
-    letter-spacing: 1px;
+} */
+.lnk-white{
+    color: #EBFFDC !important;
+    font-weight: 500;
+    /* text-transform: uppercase; */
+}
+.lnk-white:hover{
+    color: #9ec2f6 !important;
 }
 .lnk-light{
     color: rgb(136,136,136);
@@ -80,10 +98,36 @@ p, li{
 }
 .txt-white{
     font-weight: 300;
-    color: white;
+    color: #EBFFDC !important;
+}
+.txt-white-b{
+    font-weight: 600;
+    color: #EBFFDC !important;
+}
+.txt-white-sm{
+    color: #EBFFDC !important;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.txt-white-misc{
+    color: #EBFFDC !important;
+
+    font-weight: 500;
+}
+.txt-light-sm{
+    color: #EBFFDC !important;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: 1px;
 }
 .txt-view{
     color:azure;
+}
+.title{
+    font-weight: 500;
 }
 .mono{
     font-family: monospace !important;
@@ -102,10 +146,15 @@ li{
 .main-line{
     margin: 0.8rem 0;
 }
+
+
+
+/*************PROJECT INFO**************/
 .project{
     display: block;
     position: relative;
     overflow: hidden;
+    margin-bottom: 0.8rem;
 }
 .project-media{
     aspect-ratio: 16/9;
@@ -134,14 +183,83 @@ li{
 .project:hover .project-media{
     transform:scale(1.05);
 }
+/* Individual dividers: visible by default */
+.work-divider {
+    display: block;
+}
 
-/* **********INFO*********** */
+/* Full-width dividers: hidden by default */
+.work-divider-full {
+    display: none;
+}
+
+/* Desktop: 4 columns */
+@media (min-width: 992px) {
+
+    /* Hide individual dividers */
+    .work-divider {
+        display: none;
+    }
+
+    /* Show divider spanning all 4 columns */
+    .work-divider-full {
+        display: block;
+    }
+
+}
+
+
+
+/*****************INFO***************/
+.bg-about{
+    background-color: #244b93 !important;
+}
+.txt-blue{
+    color: #6a99ff !important;
+    font-weight: 300;
+}
+.txt-blue-sm{
+    color: #6a99ff !important;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.txt-2-sm{
+    color: #ffee6a !important;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.txt-3-sm{
+    color: #ff6a6a !important;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.txt-yellow-lnk{
+    color: #FFF700 !important;
+    font-weight: 300;
+}
+.txt-yellow-lnk:hover{
+    color: #15c0f9 !important;
+}
+h4 > a{
+    font-size: 1.5rem !important;
+    /* color: #6a99ff !important; */
+}
+h4 > a:hover{
+    font-size: 1.5rem !important;
+    color: #9ec2f6 !important;
+}
 .about-media{
+    border: 1px solid white;
     aspect-ratio: 1/1;
     width: 100%;
-    margin-bottom: 0.8rem;
     padding-right: 0; 
-    filter: grayscale();
+    /* filter: grayscale(); */
     object-fit: cover;
     vertical-align: middle;
 }
@@ -155,15 +273,39 @@ li{
 
 /* **********MISC*********** */
 .gallery-img{
-    /* height: fit-content; */
+    width: 100%;
     margin-bottom: 1rem;
+}
+/* Individual dividers: visible by default */
+.gallery-item .line {
+    display: block;
+}
+
+/* Full-width dividers: hidden by default */
+.gallery-divider {
+    display: none;
+}
+
+/* Desktop: 4 columns */
+@media (min-width: 992px) {
+
+    /* Hide individual dividers */
+    .gallery-item .line {
+        display: none;
+    }
+
+    /* Show divider spanning all 4 columns */
+    .gallery-divider {
+        display: block;
+    }
+
 }
 
 /* **********FOOTER*********** */
 footer{
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     font-size: 0.8rem;
     margin-top: auto;
     padding-bottom: 0.8rem;

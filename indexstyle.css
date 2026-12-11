@@ -11,7 +11,10 @@ body{
     padding: 0 0.8rem;
     height: 100svh;
     display: flex;
+    /* background-color: rgb(21, 33, 56) !important; */
+    background-color: #244b93 !important;
     flex-direction: column;
+    justify-content: space-between;
     overflow-x: hidden;
     -ms-overflow-style: none;  /* Internet Explorer 10+ */
     scrollbar-width: none;
@@ -42,16 +45,28 @@ a:hover{
     padding-top: 0.8rem;
     top: 0;
 }
+#index-h{
+    z-index: 100;
+    color: #EBFFDC !important;
+    font-weight: 300;
+}
 #index-links{
     display: flex;
     gap: 1rem;
 }
 .lnk-white{
-    color: white;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    color: #EBFFDC !important;
+    font-weight: 500;
+}
+.lnk-white:hover{
+    color: #9ec2f6 !important;
+}
+.txt-blue{
+    color: #6a99ff !important;
+    font-weight: 500 !important;
 }
 #butterfly-box {
+    mix-blend-mode: plus-lighter;
     position: fixed;
     top:0;
     left:0;
