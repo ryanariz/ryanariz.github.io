@@ -6,7 +6,7 @@
             "title":"Primero Latino — La Salita de Washington Heights",
             "services":["Spatial Previsualization","Experiential Design","3D Rendering"],
             "date":"2025",
-            "text": "For the 25th NYLFF Closing Block Party, and in collaboration with event planner Sovereign Bee, I developed the previsualization renders for Primero Latino's La Salita de Washington Heights. The nostalgic installation was inspired by Bad Bunny's La Casita Pop Up and designed to celebrate the culture and presence of the Latino community.<br><br>In addition to creating the renderings, I assisted with on-site installation and event setup, helping translate the visual concept into the final physical experience for the festival’s closing celebration.<br><br>Click <a href=\"https://www.instagram.com/p/DPvvPxoEdwx/\" class=\"lnk-copy\">here</a> to see a glimpse of the event.",
+            "text": "For the 25th NYLFF Closing Block Party, and in collaboration with event planner Sovereign Bee, I developed the previsualization renders for Primero Latino's La Salita de Washington Heights. The nostalgic installation was inspired by Bad Bunny's La Casita Pop Up and designed to celebrate the culture and presence of the Latino community.<br><br>In addition to creating the renderings, I assisted with on-site installation and event setup, helping translate the visual concept into the final physical experience for the festival’s closing celebration.<br><br>Click <a href=\"https://www.instagram.com/p/DPvvPxoEdwx/\" class=\"lnk-white\">here</a> to see a glimpse of the event.",
             "main":"/Portfolio-Content/primero-latino/main.webp",
             "media": [
                 [
@@ -89,8 +89,8 @@
                 ],
                 [
                     {
-                        "type": "copy-body",
-                        "text": "Event Producer: Sovereign Bee Events<br>Videographer: Bertrand Jean<br>Fabrication: Good Company, Printed Graphics"
+                        "type": "body",
+                        "body": "Event Producer: Sovereign Bee Events<br>Videographer: Bertrand Jean<br>Fabrication: Good Company, Printed Graphics"
                     }
                 ]
             ]

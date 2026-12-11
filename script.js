@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 // IMAGE
                 if (item.type === "image") {
                     return `
-                        <div class="col col-12 col-md-${colSize} ${item.style}">
+                        <div class="col col-12 col-md-${colSize}">
                             <img src="${item.src}" class="${item.class} page-media" loading="lazy">
                         </div>
                     `;
@@ -107,6 +107,13 @@ document.addEventListener("DOMContentLoaded", async () => {
                     return `
                         <div class="col col-12 ${item.style}">
                             <p class="txt-white-sm">${item.text}</p>
+                        </div>
+                    `
+                }
+                if (item.type === "body"){
+                    return `
+                        <div class="col col-12 ${item.style}">
+                            <p class="txt-white">${item.body}</p>
                         </div>
                     `
                 }
